@@ -1,5 +1,5 @@
 ##### UNIVERSIDAD LATINA DE COSTA RICA - BACHILLERATO EN INGENIERÍA ELECTRÓNICA - MICROCONTROLADORES
-##### Bryan FALLAS LEÓN
+##### Bryan Fallas León
 
 ##### Velocidad de parpadeo, Introducción a Arduino
 ###### Descripción del Sistema
