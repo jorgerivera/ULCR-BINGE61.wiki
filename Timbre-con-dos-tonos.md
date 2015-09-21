@@ -2,7 +2,7 @@
 
 
 ## UNIVERSIDAD LATINA DE COSTA RICA - BACHILLERATO EN INGENIERÍA ELECTRÓNICA - MICROCONTROLADORES
-# Mayron Jiménez  Sánchez
+### Mayron Jiménez  Sánchez
 
 ### Timbre con dos tonos, Introducción a Arduino
 
@@ -13,6 +13,7 @@ El laboratorio consiste en la implementación de un arduino y un buzzer para pro
 
 ### Listado de componentes requeridos
 Para implementar el circuito timbre con dos tonos es necesario contar con:
+
 1. Tarjeta ARDUINO UNO 
 1. Cable USB para Arduino.
 1. Tarjeta Protoboard.
@@ -25,36 +26,36 @@ Para implementar el circuito timbre con dos tonos es necesario contar con:
 ### Esquemático o diagrama del circuito
 
 ### Código del programa
-int boton1=2;
-int boton2=4;
-int buzzer = 7;
-int buttonState1 = 0;
-int buttonState2 = 0;
+`int boton1=2;`
+`int boton2=4;`
+`int buzzer = 7;`
+`int buttonState1 = 0;`
+`int buttonState2 = 0;`
  
-void setup() {
-  // put your setup code here, to run once:
-  tone(7,3000,1000);
-	pinMode(boton1, INPUT); 	
-	pinMode(boton2, INPUT);
-	pinMode(buzzer, OUTPUT);
-}
+`void setup() {`
+  `// put your setup code here, to run once:`
+  `tone(7,3000,1000);`
+	`pinMode(boton1, INPUT); 	`
+	`pinMode(boton2, INPUT);`
+	`pinMode(buzzer, OUTPUT);`
+`}`
  
-void loop() {
-  // put your main code here, to run repeatedly:
-  buttonState1 = digitalRead(boton1);
-  buttonState2 = digitalRead(boton2);
+`void loop() {`
+  `// put your main code here, to run repeatedly:`
+  `buttonState1 = digitalRead(boton1);`
+  `buttonState2 = digitalRead(boton2);`
  
-  if (buttonState1 == HIGH) { 	
+  `if (buttonState1 == HIGH) { 	`
    	
-	tone(7,440,1000); 
-  }
-  else if (buttonState2 == HIGH){
+	`tone(7,440,1000); `
+  `}`
+  `else if (buttonState2 == HIGH){`
 	
-	tone(7,1000,1000);
-  }
+	`tone(7,1000,1000);`
+  `}`
  
  
-}
+`}`
 
 ### Descripción del programa realizado
 
