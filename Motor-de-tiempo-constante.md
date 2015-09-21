@@ -25,7 +25,7 @@ Se realiza un pequeño circuito, dicha práctica se basa en el uso de un microco
 
 * Esquemático
 
-![](http://www.subirimagenes.com/imagedata.php?url=http://s2.subirimagenes.com/otros/9473399labc6b.jpg)
+![]( https://raw.githubusercontent.com/jorgerivera/ULCR-BINGE61/master/assets/Lab1c6.jpg)
 
 
 * Código 
