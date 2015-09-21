@@ -2,10 +2,10 @@
 
 
 ## UNIVERSIDAD LATINA DE COSTA RICA - BACHILLERATO EN INGENIERÍA ELECTRÓNICA - MICROCONTROLADORES
-Mayron Jiménez  Sánchez
+# Mayron Jiménez  Sánchez
 
-Timbre con dos tonos, Introducción a Arduino
-Descripción del Sistema
+### Timbre con dos tonos, Introducción a Arduino
+### Descripción del Sistema
 
 
 El laboratorio consiste en la implementación de un arduino y un buzzer para produzcas dos diferentes tonos con  frecuencias distintas mediante el uso  de dos botones,  instalados en la protoboard , que al presionar el cualquiera de los dos,  el buzzer  emite un  sonido diferente.
