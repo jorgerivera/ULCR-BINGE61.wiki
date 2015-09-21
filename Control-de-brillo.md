@@ -19,7 +19,7 @@ Para implementar el circuito controlador del brillo de un LED con un potencióme
 ###### Esquemático o diagrama del circuito
 El diagrama del circuito implementado se muestra a continuación:
 
-
+![](https://raw.githubusercontent.com/jorgerivera/ULCR-BINGE61/master/assets/Lab1c2.png)
 
 ###### Código del programa
 const int led = 5; // Conexión del LED al pin 5
