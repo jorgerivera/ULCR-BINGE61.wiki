@@ -1,3 +1,4 @@
+# **UNIVERSIDAD LATINA DE COSTA RICA – BINGE-61 LABORATORIO DE MICROCONTROLADORES**
 # **Laboratorio 1: Selección de mensaje con botones**
 
 **Luis Manuel Pineda Arredondo**
