@@ -51,11 +51,11 @@ Para implementar el circuito timbre con dos tonos es necesario contar con:
   `}`
   `else if (buttonState2 == HIGH){`
 	
-	`tone(7,1000,1000);`
-  `}`
+	tone(7,1000,1000);
+  }
  
  
-`}`
+}
 
 ### Descripción del programa realizado
 
