@@ -50,46 +50,46 @@ uno está en bajo, mostrar´a en pantalla el mensaje
 ”BottonUno”, y por el contrario, si el botón dos
 está en bajo, el mensaje mostrado será ”BottonDos”.
 
-const int buttonPin1 = 11;
+`const int buttonPin1 = 11;`
 
-const int buttonPin2= 12;
+`const int buttonPin2= 12;`
 
-const int ledPin = 13;
+`const int ledPin = 13;`
 
-int buttonState1 = 0;
+`int buttonState1 = 0;`
 
-int buttonState2 = 0;
+`int buttonState2 = 0;`
 
-void setup()
+`void setup()`
 
-{
+`{`
 
-Serial.begin(9600);
+`Serial.begin(9600);`
 
-}
+`}`
 
-void loop()
+`void loop()`
 
-{
+`{`
 
-buttonState1 = digitalRead(buttonPin1);
+`buttonState1 = digitalRead(buttonPin1);`
 
-buttonState2 = digitalRead(buttonPin2);
+`buttonState2 = digitalRead(buttonPin2);`
 
-if (buttonState1 == LOW)
+`if (buttonState1 == LOW)`
 
-{
+`{`
 
-Serial.println(”BottonUno”);
+`Serial.println(”BottonUno”);`
 
-}
+`}`
 
-else if (buttonState2 == LOW)
+`else if (buttonState2 == LOW)`
 
-{
+`{`
 
-Serial.println(”BottonDos”);
+`Serial.println(”BottonDos”);`
 
-}
+`}`
 
-}
+`}`
