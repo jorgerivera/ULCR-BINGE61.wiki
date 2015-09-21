@@ -24,25 +24,37 @@ Para implementar el circuito timbre con dos tonos es necesario contar con:
 
 
 ### Esquemático o diagrama del circuito
+![](https://raw.githubusercontent.com/jorgerivera/ULCR-BINGE61/master/assets/Lab1c5.jpg)
 
 ### Código del programa
+
 `int boton1=2;`
+
 `int boton2=4;`
+
 `int buzzer = 7;`
+
 `int buttonState1 = 0;`
+
 `int buttonState2 = 0;`
  
 `void setup() {`
+
   `// put your setup code here, to run once:`
+
   `tone(7,3000,1000);`
-	`pinMode(boton1, INPUT); 	`
+	`pinMode(boton1, INPUT); `
+
 	`pinMode(boton2, INPUT);`
+
 	`pinMode(buzzer, OUTPUT);`
 `}`
  
 `void loop() {`
   `// put your main code here, to run repeatedly:`
+
   `buttonState1 = digitalRead(boton1);`
+
   `buttonState2 = digitalRead(boton2);`
  
   `if (buttonState1 == HIGH) { 	`
