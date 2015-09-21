@@ -1,16 +1,16 @@
 # **UNIVERSIDAD LATINA DE COSTA RICA – BINGE-61 LABORATORIO DE MICROCONTROLADORES**
-# **Laboratorio 1: Selección de mensaje con botones**
+##  **Laboratorio 1: Selección de mensaje con botones**
 
 **Luis Manuel Pineda Arredondo**
 
-## **I. DESCRIPCIÓN**
+**I. DESCRIPCIÓN**
 
 Con la ayuda de un arduino se generaran dos
 mensajes diferentes en un medio virtual. Estos mensajes
 se obtendrán al presionar cualquiera de los dos
 interruptores.
 
-## **II. MATERIALES**
+**II. MATERIALES**
 
 Para esta práctica se utilizaron los siguientes
 materiales.
@@ -29,11 +29,11 @@ Cant. Material
 
 9     Cables
 
-## **III. ESQUEMÁTICO**
+**III. ESQUEMÁTICO**
 
 <a href="http://es.tinypic.com?ref=2upfuj5" target="_blank"><img src="http://i57.tinypic.com/2upfuj5.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-## **IV. DESCRIPCIÓN DEL PROGRAMA REALIZADO**
+**IV. DESCRIPCIÓN DEL PROGRAMA REALIZADO**
 
 Primeramente se declararon las entradas del
 arduino que se van a utilizar, para definir su
