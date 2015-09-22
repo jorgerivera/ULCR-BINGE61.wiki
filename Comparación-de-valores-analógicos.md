@@ -1,6 +1,6 @@
-                              UNIVERSIDAD LATINA DE COSTA RICA    
-                           BACHILLERATO EN INGENIERÍA ELECTRÓNICA   
-                                     MICROCONTROLADORES  
+                          UNIVERSIDAD LATINA DE COSTA RICA    
+                       BACHILLERATO EN INGENIERÍA ELECTRÓNICA   
+                                 MICROCONTROLADORES  
 **Warner Durán Acuña**  
 
 **Comparación de valores analógicos, Introducción a Arduino**  
