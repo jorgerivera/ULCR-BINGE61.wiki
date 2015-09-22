@@ -14,6 +14,7 @@ Cant. Material
 # DIAGRAMA DEL CIRCUITO
 En la siguiente figura se detalla el diagrama del circuito construido, se utiliza una tarjeta Arduino como integración del servomotor con la parte de manejo del control de posición angular.
 
+
 A nivel general el servomotor tienen tres cables:energía, la tierra y de señal. El cable de alimentación es típicamente rojo, y debe ser conectado al pin 5V de la placa Arduino. El cable de tierra suele ser negro y debe estar conectado a un conector de tierra en el tablero y a la tierra del protoboard. El control de señal es normalmente de color amarillo y se debe conectar al pin 3 de la placa Arduino.
 
 El potenciómetro debe ser conectado de manera que sus dos pines exteriores están conectados al poder (+ 5V) y a tierra, y su pin central esta conectado a la entrada analógica A0 en el Arduino.
