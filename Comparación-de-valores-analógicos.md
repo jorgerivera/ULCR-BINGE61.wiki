@@ -25,7 +25,7 @@ Los componentes requeridos para el sistema son los siguientes:
   
 ![](https://cloud.githubusercontent.com/assets/14487615/10009956/4de3cfac-60a1-11e5-98e1-ffecc79fd3bf.png)
 
-**IV.	Descrpción del programa.**  
+**IV.	Descripción del programa.**  
 
 `int sensorPin1 = A0;   // Selecciona el pin de entrada para el potenciómetro 1.`  
 `int sensorPin2 = A1;   // Selecciona el pin de entrada para el potenciómetro 2.`  
