@@ -1,7 +1,7 @@
-### UNIVERSIDAD LATINA DE COSTA RICA – BINGE-61 LABORATORIO DE MICROCONTROLADORES
+## UNIVERSIDAD LATINA DE COSTA RICA – BINGE-61 LABORATORIO DE MICROCONTROLADORES
 ### Laboratorio 2: ADC + LiquidCrystal
 
-**Luis Manuel Pineda Arredondo, Warner Durán Acuña**
+_Luis Manuel Pineda Arredondo, Warner Durán Acuña_
 
 **I. Descripción**
 
