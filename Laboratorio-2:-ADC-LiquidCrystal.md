@@ -1,13 +1,14 @@
-# Laboratorio 2: ADC + LiquidCrystal
+### UNIVERSIDAD LATINA DE COSTA RICA – BINGE-61 LABORATORIO DE MICROCONTROLADORES
+### Laboratorio 2: ADC + LiquidCrystal
 
 Luis Manuel Pineda Arredondo, Warner Durán Acuña
 
-## I. Descripción
+**I. Descripción**
 
 Se leerá el valor de un potenciómetro utilizando el convertidor Analógico a Digital y se mostrará el resultado en una pantalla de cristal líquido con un mensaje apropiado.
 Además el proyecto contará con un led que parpadeará a una frecuencia de 1Hz de forma constante.
 
-## II. Materiales
+**II. Materiales**
 
 	Cantidad  Material
 	2 	   Arduino 		
@@ -18,13 +19,13 @@ Además el proyecto contará con un led que parpadeará a una frecuencia de 1Hz 
 	2	   Resistencias variadas 
 	42	   Cables		
 
-## III. Esquemático
+**III. Esquemático**
 
 <a href="http://es.tinypic.com?ref=dzdr3k" target="_blank"><img src="http://i62.tinypic.com/dzdr3k.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-## IV. Descripción del programa realizado
+**IV. Descripción del programa realizado**
 
-### IV-A. Programa sin máquina de estados
+_IV-A. Programa sin máquina de estados_
 
 Primero se hizo un programa sin máquina de estados, en la cual para iniciar se  llama la librería del LCD de 16x2 en la que a su vez se declaran su salidas con el Arduino. Después se declara la salida del potenciómetro, que servirá para medir el valor de la resistencia del mismo, por último se declara el puerto del LED que va parpadear a una frecuencia de 1Hz. 
 Seguidamente en el “void setup”, se definen las dimensiones del LCD, luego en la primera fila del LCD se imprime la palabra “Resistencia” y se asigna como salida el pin al que se va conectar el LED que parpadea.
@@ -81,7 +82,7 @@ Por último entra la programación del LED. Primero se asigna el puerto al que e
 
 `}`
 
-### IV-B. Programa con máquina de estados
+_IV-B. Programa con máquina de estados_
 
 En la sección de declaración de variables, se hace lo mismo que en el programa sin máquina de estados, con la excepción de que hay que agregar dos cosas. La primera, es que se asigna una variable de estado y una variable de cambio para las máquinas de estado. La segunda cosa a realizar es la asignación de una función de tiempo, para poder tomar el tiempo exacto que va tardarse en apagar el LED u encender sin la necesidad de hacer un delay.
 Posteriormente en el “void setup” se ejecuta nuevamente lo mismo que el programa sin máquina de estados, con la excepción de que se agregan dos líneas: “estado=1”  y “cambio=1”. Estas se utilizan para inicializar las máquinas de estado en el estado uno, ya que no queremos que se inicien en otro estado.
