@@ -1,7 +1,7 @@
 # Laboratorio 2: Máquinas de estados
 
 ## Introducción
-Los estudiantes se organizarán en parejas y realizarán un proyecto utilizando la tarjeta Arduino para resolver una pequeña tarea. Cada pareja resolverá ́un problema y presentará dos soluciones: una usando máquinas de estados y una sin usarlas.
+Los estudiantes se organizarán en parejas y realizarán un proyecto utilizando la tarjeta Arduino para resolver una pequeña tarea. Cada pareja resolverá un problema y presentará dos soluciones: una usando máquinas de estados y una sin usarlas.
 
 ## Proyectos que se realizarán
 * [Sensor de flexión serial](Sensor de flexión serial)
