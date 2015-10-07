@@ -5,7 +5,7 @@ Los estudiantes se organizarán en parejas y realizarán un proyecto utilizando 
 
 ## Proyectos que se realizarán
 * [Sensor de flexión serial](Sensor de flexión serial)
-* [Lectura analógica: presentación en LCD](Lectura analógica: presentación en LCD)
-* [Lectura analógica: generación de tono variable](Lectura analógica: generación de tono variable)
-* [Recepción de datos seriales: presentación en LCD](Recepción de datos seriales: presentación en LCD)
-* [Recepción de datos seriales: generación de tono variable](Recepción de datos seriales: generación de tono variable)
+* [Lectura analógica: presentación en LCD](Lectura analógica y presentación en LCD)
+* [Lectura analógica: generación de tono variable](Lectura analógica y generación de tono variable)
+* [Recepción de datos seriales: presentación en LCD](Recepción de datos seriales y presentación en LCD)
+* [Recepción de datos seriales: generación de tono variable](Recepción de datos seriales y generación de tono variable)
