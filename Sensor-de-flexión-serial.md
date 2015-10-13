@@ -27,27 +27,29 @@ Sin máquina de estados:
 
 `int led = 13;`
 
+
 `void setup() {`
 
-`Serial.begin(9600);`
+   `Serial.begin(9600);`
 
-`pinMode(13,OUTPUT);`
+   `pinMode(13,OUTPUT);`
 
 `}`
 
+
 `void loop() {`
 
- `int valor_sensor = analogRead(A0);`
+    `int valor_sensor = analogRead(A0);`
 
- `Serial.println(valor_sensor);`
+    `Serial.println(valor_sensor);`
 
- `digitalWrite(led, HIGH);   `
+    `digitalWrite(led, HIGH);   `
 
- `delay(500);               `
+    `delay(500);               `
 
- `digitalWrite(led, LOW);    `
+    `digitalWrite(led, LOW);    `
 
- `delay(500);          `
+    `delay(500);          `
 
 `}`
 
@@ -63,39 +65,40 @@ Con máquina de estados:
 
 `unsigned long ultimoCambio; `
  
+
 `void setup() {`
 
- `Serial.begin(9600);`
+    `Serial.begin(9600);`
 
- `pinMode(13,OUTPUT);`
+    `pinMode(13,OUTPUT);`
 
- `estado = 1;`
+    `estado = 1;`
 
- `estado2 = 1;`
+    `estado2 = 1;`
 
 `}`
 
 `void loop() { `
 
- `maq_led();`
+    `maq_led();`
 
- `maq_estado();`
+    `maq_estado();`
 
 `}`
  
 `void maq_led(){  `
 
- `switch (estado) {`
+    `switch (estado) {`
 
- `case 1:    `
+    `case 1:    `
 
-     `digitalWrite (led, HIGH);`
+        `digitalWrite (led, HIGH);`
 
-     `estado = 2;`
+        `estado = 2;`
 
-     `ultimoCambio = millis ();`
+        `ultimoCambio = millis ();`
 
-     `break;      `
+        `break;      `
 
  `case 2:`
      `if (millis ()>= ultimoCambio + 500) {`
