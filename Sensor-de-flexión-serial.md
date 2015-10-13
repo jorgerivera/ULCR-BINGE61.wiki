@@ -1,6 +1,6 @@
 # Universidad Latina de Costa Rica - Bachillerato en Ingeniería Electrónica - Microcontroladores.
 
-## Sergio Alfaro Espósito.
+## Sergio Alfaro Espósito; Mayron Jiménez Sanchez.
 
 ## Sensor de flexión serial.
 
