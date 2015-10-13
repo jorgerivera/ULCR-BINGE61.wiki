@@ -166,160 +166,160 @@ Sin máquina de estados:
 
 El código inicia con la declaración de la variable del LED y se le asigna el pin correspondiente:
 
-int led = 13;
+`int led = 13;`
 
 Luego, en el setup, se inicia la comunicación serial, a 9600 baudios por segundo, entre el Arduino y la compuradora, además de definir el pin conectado al LED como una salida:
 
-void setup() {
+`void setup() {`
 
-Serial.begin(9600);
+`Serial.begin(9600);`
 
-pinMode(13,OUTPUT);
+`pinMode(13,OUTPUT);`
 
-}
+`}`
 
 Finalmente, en el loop, se define la variable donde se guardarán las lecturas analógicas tomadas del pin A0 y se mostrarán en el monitor serial. Además se encenderá el LED y por medio de un delay, este permanecerá encendido por 500 milisegundos, se apagará el LED y por último tomará otros 500 milisegundos para encenderse. Al final el sistema repetirá el proceso anteriormente descrito:
 
-void loop() {
+`void loop() {`
 
- int valor_sensor = analogRead(A0);
+ `int valor_sensor = analogRead(A0);`
 
- Serial.println(valor_sensor);
+ `Serial.println(valor_sensor);`
 
- digitalWrite(led, HIGH);   
+ `digitalWrite(led, HIGH);   `
 
- delay(500);               
+ `delay(500);               `
 
- digitalWrite(led, LOW);    
+ `digitalWrite(led, LOW);    `
 
- delay(500);          
+ `delay(500);          `
 
-}
+`}`
 
 Con máquina de estados:
 
 El código inicia con la declaración de las variables a utilizar:
 
-int led = 13;
+`int led = 13;`
 
-int estado;
+`int estado;`
 
-int estado2;
+`int estado2;`
 
-int lectura = analogRead(A0);
+`int lectura = analogRead(A0);`
 
-unsigned long ultimoCambio; 
+`unsigned long ultimoCambio; `
 
 Posteriormente, en el setup se inicia la comunicación serial, a 9600 baudios por segundo, entre el Arduino y la computadora. Adicionalmente se define el pin, donde estará conectado el LED, como una salida y además se configura el estado inicial de ambas máquinas de estado:
 
-void setup() {
+`void setup() {`
 
-Serial.begin(9600);
+`Serial.begin(9600);`
 
-pinMode(13,OUTPUT);
+`pinMode(13,OUTPUT);`
 
-estado = 1;
+`estado = 1;`
 
-estado2 = 1;
+`estado2 = 1;`
 
-}
+`}`
 
 Luego, en el loop se declaró las dos máquinas de estado a utilizar, una para el encendido y apagado del LED y otra para lectura análogica:
 
-void loop() { 
+`void loop() { `
 
- maq_led();
+ `maq_led();`
 
- maq_estado();
+ `maq_estado();`
 
 
 Después, tenemos la máquina de estados que corresponde al LED, en ella podemos ver cuatro casos:
 
-void maq_led(){  
+`void maq_led(){  `
 
- switch (estado) {
+ `switch (estado) {`
 
 En el primer caso, la máquina se encargará de encender el LED, pasar al estado 2 y guardar en la variable “ultimoCambio” la cantidad de milisegundos transcurridos desde el inicio del sistema:
 
- case 1:    
+ `case 1:    `
 
-     digitalWrite (led, HIGH);
+     `digitalWrite (led, HIGH);`
 
-     estado = 2;
+     `estado = 2;`
 
-     ultimoCambio = millis ();
+     `ultimoCambio = millis ();`
 
-     break;      
+     `break;      `
 
 En el caso 2, la máquina esperará a que transcurra el tiempo en la variable “ultimoCambio”, que sería, los milisegundos acumulados en caso 1 sumados a los 500 milisegundos que debe permanecer el LED encendido, una vez transcurrido este tiempo, la máquina pasará al estado 3, caso contrario, permanecerá en el estado 2:
 
- case 2:
+ `case 2:`
 
-     if (millis () >= ultimoCambio + 500) {
+     `if (millis () >= ultimoCambio + 500) {`
 
-       estado = 3;   
+       `estado = 3;   `
 
-     }
+     `}`
 
-       break;
+       `break;`
 
 En el caso 3, el LED se apaga, se pasa al estado 4 y se guarda en la variable “ultimoCambio” la cantidad de milisegundos actuales desde el último cambio:
 
- case 3:
+` case 3:`
 
-     digitalWrite (led, LOW);
+     `digitalWrite (led, LOW);`
 
-     estado = 4;
+     `estado = 4;`
 
-     ultimoCambio = millis ();
+     `ultimoCambio = millis ();`
 
-     break;
+     `break;`
 
 Finalmente, en el estado 4, la máquina tomará el mismo comportamiento del estado 2, excepto que esta vez al cumplirse el tiempo, pasará al estado 1 y repetirá el proceso:
   
- case 4:
+ `case 4:`
 
-     if (millis () >= ultimoCambio + 500) {
+     `if (millis () >= ultimoCambio + 500) {`
 
-       estado = 1;         
+       `estado = 1;         `
 
-     }
+     `}`
 
-     break;  
+     `break;  `
 
- }
+ `}`
 
-}
+`}`
 
 Posteriormente, para la máquina de estados del sistema tenemos un primer caso que se encargará de tomar la lectura analógica en el pin A0, finalizada la lectura la máquina pasará al segundo estado:
 
-void maq_estado(){
+`void maq_estado(){`
 
-  switch (estado2) {
+  `switch (estado2) {`
 
-  case 1:
+  `case 1:`
 
-  {
+  `{`
 
-      lectura = analogRead(A0);
+      `lectura = analogRead(A0);`
 
-      estado2 = 2;
+      `estado2 = 2;`
 
-      break;
+      `break;`
 
-  }    
+  `}    `
 
 
 En el caso 2, la máquina mostrará el valor de la lectura analógica en la computadora, específicamente en la herramienta monitor serial del IDE de Arduino:
 
-  case 2:
+  `case 2:`
 
-      Serial.println(lectura);
+      `Serial.println(lectura);`
 
-      estado2 = 1;
+      `estado2 = 1;`
 
-      break;  
+      `break;  `
 
-  }
+  `}`
 
-}
+`}`
