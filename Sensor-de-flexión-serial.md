@@ -28,53 +28,84 @@ Sin máquina de estados:
 `int led = 13;`
 
 `void setup() {`
+
 `Serial.begin(9600);`
+
 `pinMode(13,OUTPUT);`
 
 `}`
 
 `void loop() {`
+
  `int valor_sensor = analogRead(A0);`
+
  `Serial.println(valor_sensor);`
+
  `digitalWrite(led, HIGH);   `
+
  `delay(500);               `
+
  `digitalWrite(led, LOW);    `
+
  `delay(500);          `
+
 `}`
 
 Con máquina de estados:
 
 `int led = 13;`
+
 `int estado;`
+
 `int estado2;`
+
 `int lectura = analogRead(A0);`
+
 `unsigned long ultimoCambio; `
  
 `void setup() {`
+
  `Serial.begin(9600);`
+
  `pinMode(13,OUTPUT);`
+
  `estado = 1;`
+
  `estado2 = 1;`
 
 `}`
 
 `void loop() { `
+
  `maq_led();`
+
  `maq_estado();`
+
 `}`
  
 `void maq_led(){  `
+
  `switch (estado) {`
+
  `case 1:    `
+
      `digitalWrite (led, HIGH);`
+
      `estado = 2;`
+
      `ultimoCambio = millis ();`
+
      `break;      `
+
  `case 2:`
      `if (millis ()>= ultimoCambio + 500) {`
+
        `estado = 3;   `
+
      `}`
+
        `break;`
+
  `case 3:`
      `digitalWrite (led, LOW);`
      `estado = 4;`
