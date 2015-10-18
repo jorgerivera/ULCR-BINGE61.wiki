@@ -7,17 +7,18 @@ El sistema consiste en la implementación de un circuito capaz de llevar a cabo 
 
 ###### Listado de componentes requeridos
 Para implementar el sistema capaz de transmitir mediante el puerto serial y mostrarlo en un LCD es necesario contar con:
-\begin{itemize}
-	\item Tarjeta ARDUINO UNO (o equivalente) (2).
-	\item Cable USB para Arduino (2).
-	\item Protoboard (2).
-	\item Software IDE de Arduino.
-	\item Diodo LED de cualquier color (2).
-	\item Resistencia de 220/330 Ohms (2).
-	\item Potenciómetro de 10 kOhms (2).
-	\item Pantalla de cristal líquido LCD (2).
-	\item Cables para conexión.
-\end {itemize}
+
+
+	 Tarjeta ARDUINO UNO (o equivalente) (2).
+	 Cable USB para Arduino (2).
+	 Protoboard (2).
+	 Software IDE de Arduino.
+	 Diodo LED de cualquier color (2).
+	 Resistencia de 220/330 Ohms (2).
+	 Potenciómetro de 10 kOhms (2).
+	 Pantalla de cristal líquido LCD (2).
+	 Cables para conexión.
+
 
 ###### Esquemático o diagrama del circuito
 El diagrama del sistema implementado se muestra a continuación:
