@@ -26,8 +26,9 @@ El diagrama del sistema implementado se muestra a continuación:
 ###### Descripción del programa realizado
 En la primer código del programa que se presenta (sin máquina de estados), primeramente se incluye la librería para poder llevar a cabo el uso de la pantalla de cristal líquido:
 
-//Incluyendo la librería
-#include <LiquidCrystal.h>
+
+Primeramente, se debe incluir la librería: LiquidCrystal.h.
+
 
 Posteriormente, se da inicio a esta librería, en el cual se definen los pines a utilizar por la LCD (pines 2, 3, 4, 5, 11 y 12 en este caso); así como la definición del pin para el diodo LED de referencia (pin 9):
 
@@ -70,8 +71,7 @@ lcd.write(Serial.read());
 En el segundo código en la cual se lleva a cabo la programación por medio de máquinas de estado se ingresa primeramente la librería para poder hacer uso de la pantalla de cristal líquido LCD:
 
 
-// Incluyendo la librería
-#include <LiquidCrystal.h>
+Primeramente se debe incluir la librería LiquidCrystal.h para hacer uso del LCD.
 
 
 Una vez realizado esto, se procede a inicializar la librería definiendo los pines para el uso del LCD, de la cual se definen los pines 2, 3, 4, 5, 11 y 12 en este caso en particular; así como el pin 9 para el uso del LED de referencia. Además, a diferencia de la programación anterior, se añaden tres variables (estadoLed, estadoMaq y ultimoCambio) que servirán para emplear las máquinas de estados:
