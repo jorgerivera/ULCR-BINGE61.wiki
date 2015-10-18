@@ -32,9 +32,10 @@ Primeramente, se debe incluir la librería: LiquidCrystal.h.
 
 Posteriormente, se da inicio a esta librería, en el cual se definen los pines a utilizar por la LCD (pines 2, 3, 4, 5, 11 y 12 en este caso); así como la definición del pin para el diodo LED de referencia (pin 9):
 
-//Inicializar la librería con los números de los pines de la interface y definición del pin para el LED
-LiquidCrystal lcd(12,11,5,4,3,2);
-int pinLed = 9;
+                    //Inicializar la librería con los números de los pines de la interface y definición del pin para el LED
+
+                    LiquidCrystal lcd(12,11,5,4,3,2);
+                    int pinLed = 9;
 
 En el void setup() del programa, se ingresan aquellas acciones que solo se correrán una única vez en la ejecución de este; en este caso se añade el ajuste de la pantalla de cristal líquido, así como la velocidad definida para la comunicación serial y el pin conectado al LED como pin de salida:
 
