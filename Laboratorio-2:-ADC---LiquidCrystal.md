@@ -21,7 +21,7 @@ Además el proyecto contará con un led que parpadeará a una frecuencia de 1Hz 
 
 **III. Esquemático**
 
-<a href="http://es.tinypic.com?ref=dzdr3k" target="_blank"><img src="http://i62.tinypic.com/dzdr3k.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://es.tinypic.com?ref=ajmmio" target="_blank"><img src="http://i61.tinypic.com/ajmmio.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **IV. Descripción del programa realizado**
 
