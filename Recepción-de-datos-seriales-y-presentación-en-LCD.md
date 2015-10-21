@@ -22,7 +22,7 @@ Para implementar el sistema capaz de transmitir mediante el puerto serial y most
 
 ###### Esquemático o diagrama del circuito
 El diagrama del sistema implementado se muestra a continuación:
-
+![](https://raw.githubusercontent.com/jorgerivera/ULCR-BINGE61/master/assets/Lab2c4.png)
 
 ###### Descripción del programa realizado
 En la primer código del programa que se presenta (sin máquina de estados), primeramente se incluye la librería para poder llevar a cabo el uso de la pantalla de cristal líquido:
