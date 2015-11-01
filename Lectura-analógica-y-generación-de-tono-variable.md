@@ -37,6 +37,7 @@ valor leído.
 
 ### III. ESQUEMÁTICO DEL CIRCUITO
 
+![](http://fotos.subefotos.com/25355588dfe9c32f7dc16f93a18db4eeo.jpg)
 
 ### IV. DESCRIPCIÓN DEL PROGRAMA
 
