@@ -148,7 +148,7 @@ Se asignan como entradas o salidas.
 
 Dentro del void loop ( ), hay dos acciones que se
 
-van a llevar a cabo, una ser´a el parpadeo del Led y
+van a llevar a cabo, una será el parpadeo del Led y
 
 otra el ADC + Tone. Nombrados respectivamente
 
@@ -156,9 +156,9 @@ maqLed y maqProceso.
 
 > `void loop () {`
 
-> `maqLed(); // M´aquina de estado del Led`
+> `maqLed(); // Máquina de estado del Led`
 
-> `maqProceso(); // M´aquina de estados del ADC + Tone`
+> `maqProceso(); // Máquina de estados del ADC + Tone`
 
 > `}`
 
@@ -172,9 +172,9 @@ va a llevar la cuenta de los milisegundos que han
 
 transcurrido desde que el programa comenzó. En el
 
-segundo caso se hace una comparaci´on del tiempo
+segundo caso se hace una comparación del tiempo
 
-actual es mayor o igual al último cambio m´as 500
+actual es mayor o igual al último cambio más 500
 
 milisegundos y se pasa al estado 3. Para el tercer
 
