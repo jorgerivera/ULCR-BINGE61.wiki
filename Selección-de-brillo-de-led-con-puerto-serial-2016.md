@@ -6,18 +6,18 @@
 ### Introducción a Arduino
 
 ### Descripción del Circuito
-***
+
 > El circuito consta de un led, el cual mediante la programación realizada en Arduino tendrá que variar su brillo según los datos que nosotros le indiquemos por medio de comunicación serial, en este caso se realizaran 3 variaciones por medio del
 Monitor Serial de Arduino IDE.
-***
+
 ### Materiales Necesarios
-***
-*Tarjeta Arduino UNO
-*Jumpers para conexión 
-*Resistencia de 330 Ohms
-*Protoboard
-*Led
-***
+
+* Tarjeta Arduino UNO
+* Jumpers para conexión 
+* Resistencia de 330 Ohms
+* Protoboard
+* Led
+
 ### Código en Arduino
 ***
 
@@ -36,9 +36,9 @@ Monitor Serial de Arduino IDE.
 >**else if(**dato=='D'**)** {   
 >     **analogWrite(**3,255**)**;
 >}
-***
+
 ### Descripción del código
-***
+
 > Dentro se **void setup** se encuentra la configuración de pines, por lo tanto se configura el pin 3 como salida, este pin se escogió ya que funciona como salida semi-analógica, de la misma manera se procede a iniciar la comunicación serial por medio de **Serial.begin(9600)**. Después se procede a iniciar la parte del código repetitivo dentro de **void loop**; se crea el char **dato** el cual mediante un if y 2 else if según cambie el dato en **A**, **S** o **D**, así mismo cambiará el brillo del led a como lo programamos donde el menor brillo corresponderá a un '0' y el máximo brillo corresponderá a '255', por lo tanto cuando se presione **A** el led tendrá un brillo bajo, cuando se presione **S** tendrá un brillo intermedio, y cuando se presione **D** tendrá el brillo máximo.  
-***   
+  
 
