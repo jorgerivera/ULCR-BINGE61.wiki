@@ -19,7 +19,7 @@ El sistema consiste en la elaboración de un programa capaz de hacer que un moto
 9. Diodo de silicio
 
 ## Diagrama del circuito
-
+Falta adjuntar imagen
 
 ## Código del programa
 void setup() {
@@ -50,5 +50,5 @@ void loop() {
 
 ## Descripción del código
 
-
+Falta adjuntar imagen
 
