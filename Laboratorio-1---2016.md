@@ -32,3 +32,5 @@ Para realizar el esquemático del circuito, se deberá utilizar una herramienta 
 Para presentar la descripción del código, se deberá hacer una explicación de cómo funciona el programa. Se podrá ilustrar esta sección con recortes del programa. Los recortes del listado del programa se deberán presentar utilizando las herramientas adecuadas, y con las tabulaciones correctas. 
 
 Los conceptos aprendidos deberán ser una lista de notas importantes que se hayan recogido durante la clase y de los conceptos que se aplicaron en la práctica. Deberá realizarse una breve explicación de cada elemento en la lista.
+
+La revisión se realizará el día 16 de setiembre 2016. 
