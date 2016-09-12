@@ -19,23 +19,23 @@ Monitor Serial de Arduino IDE.
 * Led
 
 ### Código en Arduino
-***
 
-`>**void setup()** {`
-`>**pinMode(**3,OUTPUT**)**;`
-`>**Serial.begin(**9600**)**;`
-`>}`
-`>**void loop()** {`
-`>**char** dato = **Serial.read()**;`
-`>**if(**dato=='A'**)** {`
-`>     **analogWrite(**3,10**)**;`
-`>}   `
-`>**else if(**dato=='S'**)** {`
-`>     **analogWrite(**3,175**)**;`
-`>}`
-`>**else if(**dato=='D'**)** {   `
-`>     **analogWrite(**3,255**)**;`
-`>}`
+
+`void setup() {`
+`pinMode(3,OUTPUT);`
+`Serial.begin(9600);`
+`}`
+`void loop() {`
+`char dato = Serial.read();`
+`if(dato=='A') {`
+     `analogWrite(3,10);`
+`}   `
+`else if(**dato=='S') {`
+     `analogWrite(3,175);`
+`}`
+`else if(dato=='D') {   `
+     `analogWrite(3,255);`
+`}`
 
 ### Descripción del código
 
