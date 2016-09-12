@@ -20,8 +20,8 @@ Monitor Serial de Arduino IDE.
 
 ### Código en Arduino
 
-
-`void setup() {                                                                                                 pinMode(3,OUTPUT);
+```
+void setup() {                                                                                                 pinMode(3,OUTPUT);
 Serial.begin(9600);
 }
 void loop() {
@@ -35,8 +35,8 @@ else if(dato=='S') {
 else if(dato=='D') {   
      analogWrite(3,255);
 }
-}`
-
+}
+```
 ### Descripción del código
 
 > Dentro se **void setup** se encuentra la configuración de pines, por lo tanto se configura el pin 3 como salida, este pin se escogió ya que funciona como salida semi-analógica, de la misma manera se procede a iniciar la comunicación serial por medio de **Serial.begin(9600)**. Después se procede a iniciar la parte del código repetitivo dentro de **void loop**; se crea el char **dato** el cual mediante un if y 2 else if según cambie el dato en **A**, **S** o **D**, así mismo cambiará el brillo del led a como lo programamos donde el menor brillo corresponderá a un '0' y el máximo brillo corresponderá a '255', por lo tanto cuando se presione **A** el led tendrá un brillo bajo, cuando se presione **S** tendrá un brillo intermedio, y cuando se presione **D** tendrá el brillo máximo.  
