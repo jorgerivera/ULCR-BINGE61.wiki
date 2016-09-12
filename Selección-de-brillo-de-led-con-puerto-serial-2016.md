@@ -21,7 +21,8 @@ Monitor Serial de Arduino IDE.
 ### Código en Arduino
 
 ```
-void setup() {                                                                                                 pinMode(3,OUTPUT);
+void setup() {
+pinMode(3,OUTPUT);
 Serial.begin(9600);
 }
 void loop() {
