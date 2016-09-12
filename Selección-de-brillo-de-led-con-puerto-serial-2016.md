@@ -2,9 +2,9 @@
 # Variación de brillo mediante puerto serial
 ***
 ## Universidad Latina de Costa Rica - Ingeniería Electrónica - Microcontroladores
-***
+
 ### Introducción a Arduino
-***
+
 ### Descripción del Circuito
 ***
 > El circuito consta de un led, el cual mediante la programación realizada en Arduino tendrá que variar su brillo según los datos que nosotros le indiquemos por medio de comunicación serial, en este caso se realizaran 3 variaciones por medio del
@@ -20,22 +20,22 @@ Monitor Serial de Arduino IDE.
 ***
 ### Código en Arduino
 ***
->
-**void setup()** {
-**pinMode(**3,OUTPUT**)**;
-**Serial.begin(**9600**)**;
-}
-**void loop()** {
-**char** dato = **Serial.read()**;
-**if(**dato=='A'**)** {
-     **analogWrite(**3,10**)**;
-}   
-**else if(**dato=='S'**)** {
-     **analogWrite(**3,175**)**;
-}
-**else if(**dato=='D'**)** {   
-     **analogWrite(**3,255**)**;
-}
+
+>**void setup()** {
+>**pinMode(**3,OUTPUT**)**;
+>**Serial.begin(**9600**)**;
+>}
+>**void loop()** {
+>**char** dato = **Serial.read()**;
+>**if(**dato=='A'**)** {
+>     **analogWrite(**3,10**)**;
+>}   
+>**else if(**dato=='S'**)** {
+>     **analogWrite(**3,175**)**;
+>}
+>**else if(**dato=='D'**)** {   
+>     **analogWrite(**3,255**)**;
+>}
 ***
 ### Descripción del código
 ***
