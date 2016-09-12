@@ -21,8 +21,7 @@ Monitor Serial de Arduino IDE.
 ### Código en Arduino
 
 
-`void setup() {
-***
+void setup() {
 pinMode(3,OUTPUT);
 Serial.begin(9600);
 }
@@ -36,7 +35,8 @@ else if(**dato=='S') {
 }
 else if(dato=='D') {   
      analogWrite(3,255);
-}`
+}
+}
 
 ### Descripción del código
 
