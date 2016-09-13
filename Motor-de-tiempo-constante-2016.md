@@ -22,32 +22,22 @@ El sistema consiste en la elaboración de un programa capaz de hacer que un moto
 Falta adjuntar imagen
 
 ## Código del programa
-void setup() {
-
+```
+  void setup() {
   pinMode(8,INPUT);
-
   pinMode(12,OUTPUT);
-
   digitalWrite(12,LOW);
-
 }
-
-
-void loop() {
-
+ 
+ void loop() {
  int M= digitalRead(8);
-
  if(M==LOW){
-
-  digitalWrite(12,HIGH);
-
-  delay(2000);
-
-  digitalWrite(12,LOW);
+   digitalWrite(12,HIGH);
+   delay(2000);
+   digitalWrite(12,LOW);
  } 
-
 }
-
+```
 ## Descripción del código
 
 Falta adjuntar imagen
