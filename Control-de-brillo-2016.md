@@ -44,6 +44,6 @@ Como los valores que obtenemos del potenciometro están en el rango de 0 a 1023,
 A esta función map() le tenemos que pasar 5 parámetros. El primero es el valor que queremos mapear. Después le damos el rango de valores entre los que está este valor y después el rango de valores entre los que queremos convertirlo o mapearlo. La función nos devolverá el valor equivalente, ajustado al nuevo rango.
 
 ### Resultados Obtenidos
-	Uso de pines PWM
-	Uso de funciones básicas de Arduino
+* Uso de pines PWM
+* Uso de funciones básicas de Arduino
 Se logró obtener el resultado esperado, esto gracias a 3 de las funciones básicas de Arduino explicadas por el profesor como lo son analogRead, analogWrite y map; además del uso de los pines PWM con sus respectivas funciones.
