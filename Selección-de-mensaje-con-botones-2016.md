@@ -33,21 +33,21 @@ Se utilizo el siguiente codigo:
 `}`
 
 `void loop() {`
-  `Pin1=digitalRead(A0);`
-  `Pin2=digitalRead(A1);`
+  Pin1=digitalRead(A0);
+  Pin2=digitalRead(A1);
 
-    `if (Pin1 == HIGH) {`
-      `if(Pin2 == HIGH){`
-        `Serial.println("ambos botones");`
-        `}`
-        `else{`
-      `Serial.println("Boton 1"); }}`
-  `else if(Pin2 == HIGH){`
-      `Serial.println("Boton2");`
-  `}`
-      `else{`
-       `Serial.println("Ninguno presionado");`
-  `}`
+    if (Pin1 == HIGH) {
+      if(Pin2 == HIGH){
+        Serial.println("ambos botones");
+        }
+        else{
+      Serial.println("Boton 1"); }}
+  else if(Pin2 == HIGH){
+      Serial.println("Boton2");
+  }
+      else{
+       Serial.println("Ninguno presionado");
+  }
  
   `delay(100);`
 `}`
