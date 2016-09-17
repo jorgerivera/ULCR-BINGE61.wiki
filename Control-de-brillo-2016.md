@@ -14,6 +14,7 @@
 * Tarjeta Arduino UNO
 * Jumpers para conexión 
 * Resistencia de 330 Ohms
+* Potenciómetro de 10 kOhms
 * Protoboard
 * Led
 
