@@ -46,4 +46,5 @@ A esta función map() le tenemos que pasar 5 parámetros. El primero es el valor
 ### Resultados Obtenidos
 * Uso de pines PWM
 * Uso de funciones básicas de Arduino
+
 Se logró obtener el resultado esperado, esto gracias a 3 de las funciones básicas de Arduino explicadas por el profesor como lo son analogRead, analogWrite y map; además del uso de los pines PWM con sus respectivas funciones.
