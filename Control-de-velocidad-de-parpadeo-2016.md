@@ -26,7 +26,7 @@ En la siguiente práctica se implementará un circuito el cual será capaz de co
     void setup() { // aquí se pondrá el código que solo se correrá una vez al iniciar el programa:
       
   
-      pinMode(pinLed, OUTPUT);  // Se indica que el pin asignado como pinLed, será una salida.
+      pinMode(pinLed, OUTPUT);  // Se indica que el pin asignado como pinLed, será un pin de salida.
   
     }
 
